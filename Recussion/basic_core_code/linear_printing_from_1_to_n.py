@@ -1,0 +1,7 @@
+def function(i,n):
+    if i>n:
+        return
+    print(i)
+    function(i+1,n)
+
+function(1,10)
